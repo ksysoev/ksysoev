@@ -4,17 +4,15 @@
 
 Commits:
 
-- <a href="https://github.com/ksysoev/mimir/commit/d751e5416dd3523f139f71b8a45ff25c37c8e240">d751e54</a>: fix: add blank line before if to satisfy wsl_v5 linter
-- <a href="https://github.com/ksysoev/mimir/commit/877b2cb45afb16f064fe0ee7f245d295a7c4e43e">877b2cb</a>: fix: address PR review comments
+- <a href="https://github.com/ksysoev/duet.nvim/commit/a4b7d3885075ace032285e3b41318884eea3b0ff">a4b7d38</a>: Fix round 3 review findings in the Claude-like fake
 
-- patchKey: add early Content-Type header check before io.ReadAll to
-  avoid buffering large bodies that will be rejected with 415; core
-  still owns the authoritative validation for non-HTTP callers
-- parseIfVersion: reject ifVersion=0 with 400; valid stored versions
-  start at 1 so 0 is ambiguous with the absent-parameter convention
-- add TestAPI_putKey_ZeroIfVersion_Returns400 and
-  TestAPI_patchKey_ZeroIfVersion_Returns400 to cover the new guard
-- <a href="https://github.com/ksysoev/mimir/commit/5bcd2b0863710007ecfb0fc7b013c49c5a9da0a6">5bcd2b0</a>: fix: remove trailing newline in store.go to satisfy gofmt
+Tabs show as spaces so rows keep their width, submit is announced after the prompt is saved and drawn, cases assert on the drawn menu and summary frames instead of duet.log wording, and the ask case proves the second send is held through its on_done. Refs #99.
+- <a href="https://github.com/ksysoev/duet.nvim/commit/5de8716df3c18751ea3608c239d36c08fc20a93e">5de8716</a>: Fix round 2 review findings in the Claude-like fake
+
+Reply rows wrap after their prefix instead of being cut, dialog rows wrap at word boundaries as Claude Code does, a late paste joins a late slash command, paste summaries are forgotten after a submit and deleted whole, and the hidden-agent case proves nothing reached the dialog before the user answered it. Refs #99.
+- <a href="https://github.com/ksysoev/duet.nvim/commit/ed3da685d3c820c0c3399fb4f4fdeb71e035c433">ed3da68</a>: Fix round 1 review findings in the Claude-like fake
+
+The resize case now checks a fresh draw at the new size (it passed without a redraw), events come after the screen they announce, a half-written prompts line is not decoded, the 2.1.330 menu-below screen follows its capture, typed keys keep their order behind a delayed paste, and comments match the code. Refs #99.
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
