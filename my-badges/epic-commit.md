@@ -6,6 +6,17 @@ Commits:
 
 - <a href="https://github.com/ksysoev/atta/commit/45a0a70cf78b040e4da72f4d143b4e92cbb92752">45a0a70</a>
 - <a href="https://github.com/ksysoev/atta/commit/f781bed758b7f2ee6c749a0ce3ea1514dc6501a1">f781bed</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/5ac00d9a775092dbb8eff5eaf69fce0aae5a0138">5ac00d9</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/11a6e001083ef60bf0ea55e34e82cb029485c060">11a6e00</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/f3631ac44894f273b03ef50c6ef7f5b97ea08fec">f3631ac</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/c29510604d5ce4dde7aca0f951830c59aea2a212">c295106</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/53f55b17b43bea5a3c3cfee4325bcf635f16e21f">53f55b1</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/b7f58ea2a94d679e54876dbbb8121f1bd67e295c">b7f58ea</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/faae057d1dec4a48e9919d40ee7aea7d972a6210">faae057</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/803a08df1a5c5c084228972b3bb658c6838bdbfd">803a08d</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/408acbf5b0ff3157824acb9fd904ee1d513d9bde">408acbf</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/8edd0802bb9a16dcec398824d0346f595c8d43e1">8edd080</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/fd99d6097d81a5bb4881995ed3ef4e6ce6954079">fd99d60</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/e9863049d52837096600592e52fee8bba5249f87">e986304</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/3700c5408066427cd87eb552b04050f30a90a147">3700c54</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/3846f9b0b9c8d412e96891d4d4e8563e57aabc12">3846f9b</a>
@@ -386,6 +397,7 @@ Commits:
 - <a href="https://github.com/ksysoev/authkeeper/commit/1645e413fe2c5e0d80ee31b2b2e0048391f7736f">1645e41</a>
 - <a href="https://github.com/ksysoev/authkeeper/commit/7cb7793fa28044cb474cecc1290645559c0445e4">7cb7793</a>
 - <a href="https://github.com/ksysoev/authkeeper/commit/5abaf784ab0e395ac32f91dc69a4ba2aad1f9d4c">5abaf78</a>
+- <a href="https://github.com/ksysoev/dotfiles/commit/e066790fb2bd19d183357163bfc9af4561b329fa">e066790</a>
 - <a href="https://github.com/ksysoev/dotfiles/commit/a1ada28b2c20685f62c6379ef7980fc6dbc62aee">a1ada28</a>
 - <a href="https://github.com/ksysoev/dotfiles/commit/b2dfaf2854d58c8389410bbc5536846f5e8b61aa">b2dfaf2</a>
 - <a href="https://github.com/ksysoev/dotfiles/commit/27e56991451da0446ea22eff762389ee402972f4">27e5699</a>
