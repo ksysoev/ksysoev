@@ -8,6 +8,7 @@ I use words like "thanks" and "please" in my issues:
 - <a href="https://github.com/go-scaffold/go-scaffold/issues/169">#169</a>: Add support for go install
 - <a href="https://github.com/ksysoev/make-it-public-tgbot/issues/84">#84</a>: feat: allow users to specify a custom key ID when creating a new token
 - <a href="https://github.com/ksysoev/duet.nvim/issues/20">#20</a>: User-initiated review: :Duet review → send annotations to agent
+- <a href="https://github.com/ksysoev/duet.nvim/issues/408">#408</a>: :Duet history resend of a review walkthrough asks the agent to apply the annotations
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>

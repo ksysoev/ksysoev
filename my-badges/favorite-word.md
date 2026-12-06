@@ -4,11 +4,11 @@
 
 My favorite commit message words are:
 
-1. add (used 2548 times)
-2. request (used 2309 times)
-3. merge (used 1988 times)
-4. pull (used 1935 times)
-5. bump (used 1853 times)
+1. add (used 2566 times)
+2. request (used 2311 times)
+3. merge (used 1992 times)
+4. pull (used 1941 times)
+5. bump (used 1857 times)
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
