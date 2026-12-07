@@ -4,12 +4,12 @@
 
 Commits:
 
+- <a href="https://github.com/ksysoev/duet.nvim/commit/117559ac6d4d497730e08cf4d84cdd7b2945f9a6">117559a</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/e06ab2b8ef4fc87c3e2ab99508851c2248bafc36">e06ab2b</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/a0f36a1e01aaaf2dcd9717f19057df1cd13ea6a8">a0f36a1</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/db9984c6c29a79543040dcf7fbe218c7e0121a3f">db9984c</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/89491db9279bc75583261de0b523abf0fe0517d4">89491db</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/c877b28597829ae7f11a28437e155b2247154df3">c877b28</a>
-- <a href="https://github.com/ksysoev/duet.nvim/commit/ae4d79cce9c86736a6aa94a5ce66dc86117a773e">ae4d79c</a>
-- <a href="https://github.com/ksysoev/duet.nvim/commit/8c35224573ddd39ea992e036d018332afd81b6d2">8c35224</a>
-- <a href="https://github.com/ksysoev/duet.nvim/commit/fd99d6097d81a5bb4881995ed3ef4e6ce6954079">fd99d60</a>
-- <a href="https://github.com/ksysoev/duet.nvim/commit/f522bea2d83798b23f480cbf74780b80e171fd60">f522bea</a>
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
