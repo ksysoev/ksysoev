@@ -19,6 +19,7 @@ Repos:
 * <a href="https://github.com/ksysoev/deriv-api-bff">ksysoev/deriv-api-bff: ★2</a>
 * <a href="https://github.com/ksysoev/smcp-proxy">ksysoev/smcp-proxy: ★2</a>
 * <a href="https://github.com/ksysoev/cv">ksysoev/cv: ★2</a>
+* <a href="https://github.com/ksysoev/duet.nvim">ksysoev/duet.nvim: ★2</a>
 * <a href="https://github.com/ksysoev/geocoder">ksysoev/geocoder: ★1</a>
 * <a href="https://github.com/ksysoev/anycache">ksysoev/anycache: ★1</a>
 * <a href="https://github.com/ksysoev/rlock">ksysoev/rlock: ★1</a>
@@ -32,7 +33,6 @@ Repos:
 * <a href="https://github.com/ksysoev/stockfish">ksysoev/stockfish: ★1</a>
 * <a href="https://github.com/ksysoev/chess-review">ksysoev/chess-review: ★1</a>
 * <a href="https://github.com/ksysoev/chess-openings">ksysoev/chess-openings: ★1</a>
-* <a href="https://github.com/ksysoev/duet.nvim">ksysoev/duet.nvim: ★1</a>
 
 <sup>I have push, maintainer or admin permissions, so I'm definitely an author.<sup>
 
