@@ -4,7 +4,7 @@
 
 My favorite commit message words are:
 
-1. add (used 2578 times)
+1. add (used 2580 times)
 2. request (used 2313 times)
 3. merge (used 1994 times)
 4. pull (used 1941 times)
