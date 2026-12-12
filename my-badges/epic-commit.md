@@ -6,6 +6,13 @@ Commits:
 
 - <a href="https://github.com/ksysoev/atta/commit/45a0a70cf78b040e4da72f4d143b4e92cbb92752">45a0a70</a>
 - <a href="https://github.com/ksysoev/atta/commit/f781bed758b7f2ee6c749a0ce3ea1514dc6501a1">f781bed</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/00a2b566274f80f938867faaf8611b84a02bc0e5">00a2b56</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/04671d41d52eed823bf380701fad3ecaad47a70d">04671d4</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/aee43f8ce6a3bce932694abac79561134d93f329">aee43f8</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/fa1651fd70907a008af7313e57b1f378adedb715">fa1651f</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/ec532c5c3f7a4a2ddfd2a098f76a81ce90e6c888">ec532c5</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/99f72647be93b05b87662ae44b01264ea280071f">99f7264</a>
+- <a href="https://github.com/ksysoev/duet.nvim/commit/e82ecfc6dd19fa2c9e194d48c214abf48206ebc7">e82ecfc</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/1354c59f5e9de0955f5d482f646cdf6f4d069230">1354c59</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/3f7a67a17b3cc2d12c6e1ab3264b48067d53fc90">3f7a67a</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/832f6ce662b3254dcbcf3ed7583491854b104ae6">832f6ce</a>
