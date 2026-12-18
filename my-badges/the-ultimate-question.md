@@ -8,6 +8,7 @@
 - <a href="https://github.com/ksysoev/dotfiles/issues/42">#42</a>
 - <a href="https://github.com/ksysoev/anycache/issues/42">#42</a>
 - <a href="https://github.com/ksysoev/duet.nvim/issues/42">#42</a>
+- <a href="https://github.com/ksysoev/muster/issues/42">#42</a>
 - <a href="https://github.com/ksysoev/wasabi/issues/42">#42</a>
 - <a href="https://github.com/ksysoev/make-it-public/issues/42">#42</a>
 - <a href="https://github.com/ksysoev/omnidex/issues/42">#42</a>
