@@ -14,12 +14,12 @@ Repos:
 * <a href="https://github.com/ksysoev/rpc-redis">ksysoev/rpc-redis: ★5</a>
 * <a href="https://github.com/ksysoev/mcp-go-tools">ksysoev/mcp-go-tools: ★5</a>
 * <a href="https://github.com/ksysoev/help-my-pet">ksysoev/help-my-pet: ★3</a>
+* <a href="https://github.com/ksysoev/duet.nvim">ksysoev/duet.nvim: ★3</a>
 * <a href="https://github.com/ksysoev/bulletenboard">ksysoev/bulletenboard: ★2</a>
 * <a href="https://github.com/ksysoev/Async-com">ksysoev/Async-com: ★2</a>
 * <a href="https://github.com/ksysoev/deriv-api-bff">ksysoev/deriv-api-bff: ★2</a>
 * <a href="https://github.com/ksysoev/smcp-proxy">ksysoev/smcp-proxy: ★2</a>
 * <a href="https://github.com/ksysoev/cv">ksysoev/cv: ★2</a>
-* <a href="https://github.com/ksysoev/duet.nvim">ksysoev/duet.nvim: ★2</a>
 * <a href="https://github.com/ksysoev/geocoder">ksysoev/geocoder: ★1</a>
 * <a href="https://github.com/ksysoev/anycache">ksysoev/anycache: ★1</a>
 * <a href="https://github.com/ksysoev/rlock">ksysoev/rlock: ★1</a>
