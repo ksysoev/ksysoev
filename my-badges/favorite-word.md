@@ -4,11 +4,11 @@
 
 My favorite commit message words are:
 
-1. add (used 2641 times)
-2. request (used 2380 times)
-3. so (used 2175 times)
-4. its (used 2114 times)
-5. merge (used 2032 times)
+1. add (used 2652 times)
+2. request (used 2373 times)
+3. so (used 2211 times)
+4. its (used 2160 times)
+5. merge (used 2026 times)
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
