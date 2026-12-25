@@ -4,6 +4,8 @@
 
 Commits:
 
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/eae48513b79f507a17d3d6c7b02e491bef3779e7">eae4851</a>
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/ea778646a79714e5cbf1e0cde49aec778de6b1b7">ea77864</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/c3cbdd8dbfa0d87da884cfe7b5fe8a8da08ce036">c3cbdd8</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/8d321f6e40eb26be8c8ed0e4162d339cbc7377e9">8d321f6</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/05d036c3b88f4cf69c6c463b860b9978edc61dcc">05d036c</a>
@@ -14,6 +16,9 @@ Commits:
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/3bb6d4827c63ea96432c1fa573a4d80e00ade881">3bb6d48</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/13df8fd8b445b72726048c199316d6d21801ec32">13df8fd</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/b2ce2c0c80db0d8fee4be736d6f4476b949a314b">b2ce2c0</a>
+- <a href="https://github.com/ksysoev/muster/commit/fbe283dd571150b3eee2961f27de2f4c89811e20">fbe283d</a>
+- <a href="https://github.com/ksysoev/muster/commit/cf436a2d28d73880569ee8fd68f67ebcb297ada2">cf436a2</a>
+- <a href="https://github.com/ksysoev/muster/commit/ca595579ab3150f23bf10b59e884da839599cd59">ca59557</a>
 - <a href="https://github.com/ksysoev/muster/commit/f160cfc0d7c43b6c145fe6b80af8ea44c7e78979">f160cfc</a>
 - <a href="https://github.com/ksysoev/muster/commit/a0a9dd5735a1d59868c2dbb2d451ed36e1cb4403">a0a9dd5</a>
 - <a href="https://github.com/ksysoev/muster/commit/c4d1cdf1733c20353d6a411d96a9bc073509bb39">c4d1cdf</a>

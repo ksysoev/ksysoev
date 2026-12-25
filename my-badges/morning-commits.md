@@ -4,12 +4,12 @@
 
 Commits:
 
-- <a href="https://github.com/ksysoev/rubric.nvim/commit/c54957ec050a0939230d502f5e81d334aea06130">c54957e</a>
-- <a href="https://github.com/ksysoev/rubric.nvim/commit/608a508774e4c551dba20c0d50a4831ad77e9436">608a508</a>
-- <a href="https://github.com/ksysoev/rubric.nvim/commit/c8d51069aa658bd4acb7a86f3dcbabf404152be0">c8d5106</a>
-- <a href="https://github.com/ksysoev/rubric.nvim/commit/25e7a40b46e625769eabe3a536c2a3b4e76e12a3">25e7a40</a>
-- <a href="https://github.com/ksysoev/rubric.nvim/commit/7d90473e82f16701435166e2610dfad886b0ed3f">7d90473</a>
-- <a href="https://github.com/ksysoev/duet.nvim/commit/f8d9f56dc94b64b413ae56772ca62e5895168434">f8d9f56</a>
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/56594c2c9b2ce32428080123005179e109b52ce1">56594c2</a>
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/3f923cb02dbbab80aa8a663f1c27f7f2140a98f2">3f923cb</a>
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/86bfdd221f7b3d63b541f30c2c15abd7070b6978">86bfdd2</a>
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/2c88df1e7bbabc9c5356ebc7fede54933aa04326">2c88df1</a>
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/9c0ca51d8e1dc4c558fdc73f15eb0bf2f74b7e7f">9c0ca51</a>
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/e54e99483044c845bfb928c28914f0f1e6a7544b">e54e994</a>
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
