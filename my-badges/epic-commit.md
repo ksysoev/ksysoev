@@ -4,6 +4,7 @@
 
 Commits:
 
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/e75c025ccf3e2904b9ad649839903d00afde463a">e75c025</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/eae48513b79f507a17d3d6c7b02e491bef3779e7">eae4851</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/ea778646a79714e5cbf1e0cde49aec778de6b1b7">ea77864</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/c3cbdd8dbfa0d87da884cfe7b5fe8a8da08ce036">c3cbdd8</a>
@@ -16,6 +17,8 @@ Commits:
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/3bb6d4827c63ea96432c1fa573a4d80e00ade881">3bb6d48</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/13df8fd8b445b72726048c199316d6d21801ec32">13df8fd</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/b2ce2c0c80db0d8fee4be736d6f4476b949a314b">b2ce2c0</a>
+- <a href="https://github.com/ksysoev/muster/commit/5d8bab7b40cfce76a624ecef7a0337188467207e">5d8bab7</a>
+- <a href="https://github.com/ksysoev/muster/commit/74fa9d89f369d3bd8bcc027605ff281434ddb053">74fa9d8</a>
 - <a href="https://github.com/ksysoev/muster/commit/fbe283dd571150b3eee2961f27de2f4c89811e20">fbe283d</a>
 - <a href="https://github.com/ksysoev/muster/commit/cf436a2d28d73880569ee8fd68f67ebcb297ada2">cf436a2</a>
 - <a href="https://github.com/ksysoev/muster/commit/ca595579ab3150f23bf10b59e884da839599cd59">ca59557</a>
@@ -701,6 +704,13 @@ Commits:
 - <a href="https://github.com/ksysoev/revdial/commit/0eb80723fe73bed6e9f119b83f7906253f69d56f">0eb8072</a>
 - <a href="https://github.com/ksysoev/revdial/commit/062ee8639b17019ce4b5c194345a18dd6f14f912">062ee86</a>
 - <a href="https://github.com/ksysoev/revdial/commit/65b529e4ebd63645272b06b5aec527829c199213">65b529e</a>
+- <a href="https://github.com/ksysoev/wsget/commit/0d1928ea7f02e5bf06b6df10068cbaea98b8eadc">0d1928e</a>
+- <a href="https://github.com/ksysoev/wsget/commit/0d883cb647040827f0aba90e59499ef0a994185c">0d883cb</a>
+- <a href="https://github.com/ksysoev/wsget/commit/83df044ca25dd15937e2af694fcdbebdae0d7c84">83df044</a>
+- <a href="https://github.com/ksysoev/wsget/commit/f086b1fe16de16844ab9773edd4debe57d9b2916">f086b1f</a>
+- <a href="https://github.com/ksysoev/wsget/commit/43d920857b0f2f863f7b16cd519a6679ae4f4e33">43d9208</a>
+- <a href="https://github.com/ksysoev/wsget/commit/b3ab90aedda47ea84bfda57abe7b01f310c01e0f">b3ab90a</a>
+- <a href="https://github.com/ksysoev/wsget/commit/34046e1008b39ab10721b3bca0c5e66509365de9">34046e1</a>
 - <a href="https://github.com/ksysoev/wsget/commit/0c86f28243496e26f2ce67f63b7532ab9affe92a">0c86f28</a>
 - <a href="https://github.com/ksysoev/wsget/commit/7ec04f14d264f22680d821a113da30536d9d96d7">7ec04f1</a>
 - <a href="https://github.com/ksysoev/wsget/commit/66fffb22625ee26b155187a15f5cf0ced8b45eac">66fffb2</a>
