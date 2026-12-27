@@ -4,12 +4,12 @@
 
 Commits:
 
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/be5387bf1107ba2a5b6ac21e5ec707cb9dd0d441">be5387b</a>
+- <a href="https://github.com/ksysoev/wsget/commit/07d395101062dc429bbd1b450977792ffb7bff1d">07d3951</a>
+- <a href="https://github.com/ksysoev/wsget/commit/494f152cb1a91136e3b8a40568784c4c6c207971">494f152</a>
+- <a href="https://github.com/ksysoev/wsget/commit/5fa6b4c09983e6a7701b49772a5b953615f8826a">5fa6b4c</a>
+- <a href="https://github.com/ksysoev/wsget/commit/dfe6fb23134c52398ba91313cc732aac66136399">dfe6fb2</a>
 - <a href="https://github.com/ksysoev/wsget/commit/b29804503cbe791aa71f3b503743e2199449d016">b298045</a>
-- <a href="https://github.com/ksysoev/wsget/commit/9e6a56e7a0424fd932d7156d1250791cedb9d8f2">9e6a56e</a>
-- <a href="https://github.com/ksysoev/wsget/commit/0d1928ea7f02e5bf06b6df10068cbaea98b8eadc">0d1928e</a>
-- <a href="https://github.com/ksysoev/muster/commit/5d8bab7b40cfce76a624ecef7a0337188467207e">5d8bab7</a>
-- <a href="https://github.com/ksysoev/wsget/commit/0d883cb647040827f0aba90e59499ef0a994185c">0d883cb</a>
-- <a href="https://github.com/ksysoev/rubric.nvim/commit/56594c2c9b2ce32428080123005179e109b52ce1">56594c2</a>
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
