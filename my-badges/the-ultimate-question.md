@@ -6,6 +6,7 @@
 - <a href="https://github.com/ksysoev/wsget/issues/42">#42</a>
 - <a href="https://github.com/ksysoev/help-my-pet/issues/42">#42</a>
 - <a href="https://github.com/ksysoev/dotfiles/issues/42">#42</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/issues/42">#42</a>
 - <a href="https://github.com/ksysoev/anycache/issues/42">#42</a>
 - <a href="https://github.com/ksysoev/duet.nvim/issues/42">#42</a>
 - <a href="https://github.com/ksysoev/muster/issues/42">#42</a>

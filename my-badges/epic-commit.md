@@ -4,6 +4,45 @@
 
 Commits:
 
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/bdba738089c7ab64c96ec1d60742a3f582996e21">bdba738</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/b5808837f15222176f15019355640f89649ca061">b580883</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/fedf12f2241fd682361249f90461e1b93123c41c">fedf12f</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/df56fe6776973928619869fcbf309e7c51de9a08">df56fe6</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/8a316a2874fcbb3bb50bfc5d10bc02301aecdbc8">8a316a2</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/dad411701a25d6939b6f7a8e109dc067ff108457">dad4117</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/a8e5bd3fa036d9757701ef62a04002e1fd36b965">a8e5bd3</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/050f8ec6e2a7b278adee9f93ffd492554bac90fc">050f8ec</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/978f42065b9a90ef501b1c2b5e6d7c728dcdb191">978f420</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/3c018aa6fe5b7844c5dd6df892317be47f204138">3c018aa</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/d87bb43c04bc4cc720e54539f962dcfa61b1196b">d87bb43</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/e39b63b1d1636d9dfdfae9f02b0c0ca329902faa">e39b63b</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/e0a49798438bda2882746aa98752ff0b11e59f02">e0a4979</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/f54f030a95895faa3a56cbe7c1a29400d446cca9">f54f030</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/7c59dfa9327369392bea96f3f23fb89db8151a9e">7c59dfa</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/37a1a9679e267f1ed049684565ede460e2543854">37a1a96</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/154b2edec40c61b8b3bcb25c32336bdf6b269f73">154b2ed</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/a59b8f5d82b038c909c6beb61d76bcb579a15dfe">a59b8f5</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/19e2ec4403383c8a5c61e4cf6ba56d2b905db319">19e2ec4</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/259dcdb9051dca92263961d2c8e450904f27b5dc">259dcdb</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/cfddfb7a5370b90840f95843b721ffae60b950a4">cfddfb7</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/bcba44638723a3d93b8621c9505a025f51d6fd6e">bcba446</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/750ab4c6fc066a59eefb3ee638db40285cfe28e9">750ab4c</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/8ea6a14dccef8f1711fb8e89357efec1b242a19a">8ea6a14</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/b01072460acd46c1a339771c1f5bc4c8c018e7b6">b010724</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/efc3b1bffb21ed012c84df9a957e9e0716591e59">efc3b1b</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/aa69dd16710db8e4b1e9307223f3c8cb2143dbb5">aa69dd1</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/8d477bf1ca426a7a797eab4380549ef206c15c6a">8d477bf</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/fb612570bf2273ffc9040cef0ade0a3e7b704ceb">fb61257</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/d28d833e0d081e8830f81e4d4fb79ee5d9da5aec">d28d833</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/49f0d2b9d0cab54651bc829a4750bdba6c6bba50">49f0d2b</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/3605b3d7ad76292d3d50370753a0348ab88057e9">3605b3d</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/7b81b0a109d334973d0f0cf2473fbbb02e501fba">7b81b0a</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/dd325da41fcd8ef31fb63ab633e730f19f1b4bfb">dd325da</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/1e73ac26b1b5bff1c54ff1f8d41da3ad8c379bdc">1e73ac2</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/ed9e5102520bb0cf17a413b4cae348f400c08487">ed9e510</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/7cf08aa0ac807682c3e3604afccce35c7eb9a9eb">7cf08aa</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/500d06869d60fff39017afb6cf459a460c4bf3d1">500d068</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/f82c692a6f975e14abbdece1b35e01d51addc294">f82c692</a>
 - <a href="https://github.com/ksysoev/mermaid-text.lua/commit/f0f7dd95b7e3473e5bd15fc48396ba64cbb4ec45">f0f7dd9</a>
 - <a href="https://github.com/ksysoev/mermaid-text.lua/commit/8b6633a84c0ecc3954ef426022f440c547eced31">8b6633a</a>
 - <a href="https://github.com/ksysoev/mermaid-text.lua/commit/63dcdf7302a3ce26085083c8043764bb1ad01fa5">63dcdf7</a>
@@ -49,8 +88,6 @@ Commits:
 - <a href="https://github.com/ksysoev/muster/commit/60a43e718af8ddcc08977cc20599a502ba9cc9e6">60a43e7</a>
 - <a href="https://github.com/ksysoev/muster/commit/6942453793ef331e0c46c61d8c27d00d229bf4cc">6942453</a>
 - <a href="https://github.com/ksysoev/muster/commit/224f26e811e429620ab3ccb54f7b5c33b2e470c2">224f26e</a>
-- <a href="https://github.com/ksysoev/atta/commit/45a0a70cf78b040e4da72f4d143b4e92cbb92752">45a0a70</a>
-- <a href="https://github.com/ksysoev/atta/commit/f781bed758b7f2ee6c749a0ce3ea1514dc6501a1">f781bed</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/4482c06cecbe78c8c0feafa659f07233d4fc98b9">4482c06</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/b7c7263f1934bceb004262055bd54dbf41f930fc">b7c7263</a>
 - <a href="https://github.com/ksysoev/duet.nvim/commit/ff84880c2ec1e6c142055480882e3c58b32697b7">ff84880</a>
