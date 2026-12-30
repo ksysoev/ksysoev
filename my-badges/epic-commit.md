@@ -4,6 +4,8 @@
 
 Commits:
 
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/88eafe05e0884e59179c22515b5b4132220a5abc">88eafe0</a>
+- <a href="https://github.com/ksysoev/mermaid-text.lua/commit/81e7177f8f5015a14e485f9daf5a02e7219f06f5">81e7177</a>
 - <a href="https://github.com/ksysoev/mermaid-text.lua/commit/bdba738089c7ab64c96ec1d60742a3f582996e21">bdba738</a>
 - <a href="https://github.com/ksysoev/mermaid-text.lua/commit/b5808837f15222176f15019355640f89649ca061">b580883</a>
 - <a href="https://github.com/ksysoev/mermaid-text.lua/commit/fedf12f2241fd682361249f90461e1b93123c41c">fedf12f</a>

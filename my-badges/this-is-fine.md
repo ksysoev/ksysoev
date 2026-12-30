@@ -6,6 +6,7 @@ Pull requests:
 
 - <a href="https://github.com/ksysoev/cv/pull/8">#8</a>: Move linkedin profile content to resume format
 - <a href="https://github.com/ksysoev/cv/pull/12">#12</a>: Add Simple Analytics integration to CV page
+- <a href="https://github.com/ksysoev/rubric.nvim/pull/175">#175</a>: Draw every diagram type of mermaid-text.lua (#172)
 - <a href="https://github.com/ksysoev/anycache/pull/102">#102</a>: Timeout context interaction
 - <a href="https://github.com/ksysoev/cv/pull/4">#4</a>: Fix building PDF CV
 - <a href="https://github.com/ksysoev/cv/pull/6">#6</a>: Unify web/PDF CV styling from a single Hugo source
