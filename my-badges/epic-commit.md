@@ -49,6 +49,7 @@ Commits:
 - <a href="https://github.com/ksysoev/mermaid-text.lua/commit/8b6633a84c0ecc3954ef426022f440c547eced31">8b6633a</a>
 - <a href="https://github.com/ksysoev/mermaid-text.lua/commit/63dcdf7302a3ce26085083c8043764bb1ad01fa5">63dcdf7</a>
 - <a href="https://github.com/ksysoev/mermaid-text.lua/commit/5666ebc5fa6fa99e1f70fd3554c92b2b4338b26f">5666ebc</a>
+- <a href="https://github.com/ksysoev/rubric.nvim/commit/058c711ee4e9d46e010481290ab6dee00e933d39">058c711</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/e75c025ccf3e2904b9ad649839903d00afde463a">e75c025</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/eae48513b79f507a17d3d6c7b02e491bef3779e7">eae4851</a>
 - <a href="https://github.com/ksysoev/rubric.nvim/commit/ea778646a79714e5cbf1e0cde49aec778de6b1b7">ea77864</a>
